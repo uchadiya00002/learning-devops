@@ -1,0 +1,11 @@
+Hey, it's my day one of learning 
+Devops
+
+I am practicing Linux
+learning to create and modify files
+I learned about 
+how to move between folders with cd and check your location with pwd
+create copy remate and delete files and folders
+read a file with cat head and tail
+search a file with grep
+edit a file with nano

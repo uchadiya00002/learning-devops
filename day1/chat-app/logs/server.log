@@ -1,0 +1,5 @@
+INFO  server started on port 3000
+INFO  user ravi connected
+ERROR database connection failed
+INFO  user priya connected
+ERROR message queue timeout
